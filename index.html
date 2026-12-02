@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Новостройки Еревана — интерактивный тест</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <span class="brand-mark">Е</span>
+      <div class="brand-text">
+        <h1>Новостройки Еревана</h1>
+        <p>Интерактивный тренажёр по жилым комплексам</p>
+      </div>
+    </div>
+    <button id="copyLinkBtn" class="btn btn-ghost" type="button" title="Скопировать ссылку на сайт">
+      🔗 Скопировать ссылку
+    </button>
+  </div>
+</header>
+
+<main class="container">
+  <!-- START SCREEN -->
+  <section id="startScreen" class="screen active">
+    <div class="hero-card">
+      <h2 class="hero-title">Проверьте свои знания о новостройках Еревана</h2>
+      <p class="hero-sub">
+        Случайные вопросы по 20 жилым комплексам: цены, районы, сроки сдачи, рассрочка,
+        этажность и фотографии. Каждый запуск — новая подборка.
+      </p>
+
+      <div class="settings-grid">
+        <div class="setting">
+          <label>Режим теста</label>
+          <div class="chip-group" id="modeGroup">
+            <button class="chip active" data-mode="photo">Только по картинкам</button>
+            <button class="chip" data-mode="all">Все категории</button>
+          </div>
+        </div>
+        <div class="setting">
+          <label>Количество вопросов</label>
+          <div class="chip-group" id="countGroup">
+            <button class="chip active" data-count="10">10</button>
+            <button class="chip" data-count="20">20</button>
+            <button class="chip" data-count="30">30</button>
+            <button class="chip" data-count="all">Все</button>
+          </div>
+        </div>
+      </div>
+
+      <button id="startBtn" class="btn btn-primary btn-lg">Начать тест</button>
+
+      <div class="stats-hint">
+        <span>Вопросов в базе: <strong id="totalQuestions">—</strong></span>
+        <span>Жилых комплексов: <strong>20</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ SCREEN -->
+  <section id="quizScreen" class="screen">
+    <div class="quiz-topbar">
+      <div class="progress-info">
+        <span id="qCounter">Вопрос 1 / 10</span>
+        <span id="scoreLive">Правильно: 0</span>
+      </div>
+      <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+    </div>
+
+    <div class="question-card">
+      <div class="question-meta">
+        <span id="qMode" class="tag">Режим</span>
+        <span id="qCategory" class="tag">Категория</span>
+      </div>
+
+      <h2 id="qText" class="question-text">Текст вопроса</h2>
+
+      <div id="qImageWrap" class="question-image-wrap hidden">
+        <img id="qImage" src="" alt="Изображение ЖК" loading="lazy" />
+      </div>
+
+      <div id="answersWrap" class="answers"></div>
+
+      <div id="feedback" class="feedback hidden"></div>
+
+      <div class="quiz-actions">
+        <button id="nextBtn" class="btn btn-primary" disabled>Следующий вопрос →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULT SCREEN -->
+  <section id="resultScreen" class="screen">
+    <div class="result-card">
+      <h2 class="hero-title">Результат теста</h2>
+      <div class="score-circle">
+        <span id="scorePercent">0%</span>
+        <small id="scoreFraction">0 / 0</small>
+      </div>
+
+      <div class="result-grid">
+        <div class="result-item"><span>Правильных</span><strong id="rCorrect">0</strong></div>
+        <div class="result-item"><span>Ошибок</span><strong id="rWrong">0</strong></div>
+        <div class="result-item"><span>Время</span><strong id="rTime">0:00</strong></div>
+        <div class="result-item"><span>Точность</span><strong id="rAccuracy">0%</strong></div>
+      </div>
+
+      <div id="mistakesBlock" class="mistakes-block hidden">
+        <h3>Разбор ошибок</h3>
+        <div id="mistakesList" class="mistakes-list"></div>
+      </div>
+
+      <div class="result-actions">
+        <button id="retryMistakesBtn" class="btn btn-gold hidden">Пройти ошибки заново</button>
+        <button id="newTestBtn" class="btn btn-primary">Новый случайный тест</button>
+        <button id="backHomeBtn" class="btn btn-ghost">На главную</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> Тренажёр по новостройкам Еревана. Данные основаны на презентации каталога ЖК.</p>
+  </div>
+</footer>
+
+<script src="./js/questions.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
