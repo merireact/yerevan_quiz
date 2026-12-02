@@ -368,11 +368,38 @@
       if (state.answered && (e.key === "Enter" || e.key === "ArrowRight")) nextQuestion();
     });
   }
+  // ---------- Скрытие шапки при скролле ----------
+  function initHideHeaderOnScroll() {
+    const header = document.querySelector('.site-header');
+    if (!header) return;
+
+    let lastScrollY = window.scrollY;
+    const scrollThreshold = 50; // Чувствительность (через сколько пикселей начинать скрывать)
+
+    window.addEventListener('scroll', () => {
+      const currentScrollY = window.scrollY;
+
+      // Если прокрутили вниз больше чем на 50px — скрываем
+      if (currentScrollY > lastScrollY && currentScrollY > scrollThreshold) {
+        header.classList.add('header-hidden');
+      }
+      // Если прокручиваем вверх — показываем
+      else if (currentScrollY < lastScrollY) {
+        header.classList.remove('header-hidden');
+      }
+
+      lastScrollY = currentScrollY;
+    }, { passive: true }); // passive: true улучшает производительность скролла
+  }
 
   function init() {
     if (el.year) el.year.textContent = new Date().getFullYear();
     initSettings();
     bindEvents();
+
+    // ДОБАВЬТЕ ЭТУ СТРОКУ:
+    initHideHeaderOnScroll();
+
     try {
       if (typeof buildQuestionBank === "function") {
         const bank = buildQuestionBank();
@@ -383,6 +410,5 @@
       console.warn("Не удалось построить банк вопросов:", e);
     }
   }
-
   document.addEventListener("DOMContentLoaded", init);
 })();

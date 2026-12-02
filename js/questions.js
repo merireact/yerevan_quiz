@@ -27,7 +27,7 @@ const COMPLEXES = {
     floors: "9–16 этажей",
     parking: "4 500 000 – 7 500 000",
     deadline: "2028–2030 (ориентир)",
-    developer: "Gyurjyan",
+    developer: "ART COMPANY",
     description: "ЖК в Нор-Норке с рассрочкой до 60 месяцев и квартирами 38,7–64,7 м².",
     area: "38,7 – 64,7 м²"
   },
@@ -41,7 +41,7 @@ const COMPLEXES = {
     floors: "12–17 этажей",
     parking: "уточнить",
     deadline: "12/2029 (корп. 12), 14а — 10/2027, 14б — 12/2028, 10–11 — 04/2028",
-    developer: "Firdus",
+    developer: "ART COMPANY",
     description: "Премиальный ЖК в центре Еревана с площадями квартир 49–322 м².",
     area: "49 – 322 м²"
   },
@@ -55,7 +55,7 @@ const COMPLEXES = {
     floors: "18 этажей",
     parking: "подземная 8 000 000 – 10 000 000 драм",
     deadline: "IV квартал 2031 года (ориентир)",
-    developer: "NEO",
+    developer: "ARCADA",
     description: "2 корпуса, первые три этажа — бизнес-центры, площади от 45 м².",
     area: "от 45 м²"
   },
@@ -69,7 +69,7 @@ const COMPLEXES = {
     floors: "21 этаж",
     parking: "пока нет",
     deadline: "2031",
-    developer: "SHUNCH",
+    developer: "ARCADA",
     description: "2 корпуса по 21 этажу в Арабкире, площади 60–133 м².",
     area: "60 – 133 м²"
   },
@@ -111,7 +111,7 @@ const COMPLEXES = {
     floors: "5 корпусов; до 35 этажей",
     parking: "около 200 мест",
     deadline: "2028 год",
-    developer: "Skyline",
+    developer: "RENSHIN",
     description: "Крупный ЖК: открытый и закрытый бассейны, фитнес-центр, ~1500 квартир.",
     area: "уточнить"
   },
@@ -139,7 +139,7 @@ const COMPLEXES = {
     floors: "3 корпуса; 16 этажей",
     parking: "7 000 000",
     deadline: "2031 (ориентир)",
-    developer: "Opus",
+    developer: "ART CONSTRUCT",
     description: "458 квартир площадью 52,53–142,34 м².",
     area: "52,53 – 142,34 м²"
   },
@@ -153,7 +153,7 @@ const COMPLEXES = {
     floors: "3 корпуса; 21 этаж",
     parking: "уточнить",
     deadline: "2032 год",
-    developer: "The Address",
+    developer: "ART CONSTRUCT",
     description: "Фитнес-центр, Sky Bar, теннисный корт на крыше, кафе и детский сад.",
     area: "уточнить"
   },
@@ -195,7 +195,7 @@ const COMPLEXES = {
     floors: "1 корпус; 16 этажей",
     parking: "6 – 8 млн",
     deadline: "2027–2028 (ориентир)",
-    developer: "Parkline",
+    developer: "bedeck",
     description: "Осталась одна квартира 96 м²; площади 54–131 м².",
     area: "54 – 131 м²"
   },
@@ -223,7 +223,7 @@ const COMPLEXES = {
     floors: "около 12 этажей",
     parking: "уточнить",
     deadline: "2027 (ориентир)",
-    developer: "Garun",
+    developer: "ART RESIDENCE",
     description: "Площади квартир 60–180 м².",
     area: "60 – 180 м²"
   },
@@ -237,7 +237,7 @@ const COMPLEXES = {
     floors: "уточнить",
     parking: "уточнить",
     deadline: "уже сдано",
-    developer: "Clubhouse",
+    developer: "ART RESIDENCE",
     description: "Сданный ЖК в Норк-Мараше.",
     area: "от 34 м²"
   },
@@ -251,7 +251,7 @@ const COMPLEXES = {
     floors: "уточнить",
     parking: "уточнить",
     deadline: "уточнить",
-    developer: "Komitas Park",
+    developer: "ORD DEVELOPMENT",
     description: "ЖК в районе улиц Грибоедова, Мамиконянца и Тиграняна.",
     area: "уточнить"
   },
@@ -265,7 +265,7 @@ const COMPLEXES = {
     floors: "уточнить",
     parking: "уточнить",
     deadline: "I квартал 2028 года (ориентир)",
-    developer: "Hay View",
+    developer: "Hay Develop",
     description: "314 квартир площадью 55,9–98,7 м².",
     area: "55,9 – 98,7 м²"
   },

@@ -30,13 +30,38 @@ html, body {
 h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; margin: 0; }
 
 .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+/* Отступ для контента, чтобы он не прятался под фиксированной шапкой */
+main.container {
+  padding-top: 90px; /* Подберите значение под высоту вашей шапки (примерно 80-100px) */
+}
 
+/* На мобильных устройствах шапка обычно чуть ниже, можно скорректировать */
+@media (max-width: 720px) {
+  main.container {
+    padding-top: 130px; /* На телефонах шапка может занимать 2 строки */
+  }
+}
 /* HEADER */
 .site-header {
   background: linear-gradient(180deg, #ffffff 0%, #fbf6ee 100%);
   border-bottom: 1px solid var(--border);
-  position: sticky; top: 0; z-index: 50;
+
+  /* Меняем sticky на fixed для правильной работы анимации */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
   backdrop-filter: blur(6px);
+
+  /* Плавный переход для скрытия */
+  transition: transform 0.3s ease-in-out;
+  will-change: transform;
+}
+
+/* Класс, который будет скрывать шапку */
+.site-header.header-hidden {
+  transform: translateY(-100%);
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 14px; }
