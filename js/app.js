@@ -63,18 +63,14 @@
   const MODE_LABELS = {
     photo: "📷 Тест по картинкам",
     developer: "🏗 Застройщик",
-    district: "📍 Район",
-    address: "📍 Адрес",
+    location: "📍 Район и адрес",
     price: "💰 Стоимость",
     installment: "📆 Рассрочка",
     floors: "🏢 Этажность",
-    parking: "🅿️ Парковка",
     deadline: "📅 Сроки сдачи",
     description: "📝 По описанию",
-    area: "📐 Площади",
     mixed: "🎯 Все категории"
   };
-
   function showScreen(name) {
     Object.values(screens).forEach((s) => s.classList.remove("active"));
     screens[name].classList.add("active");
