@@ -13,9 +13,10 @@ function shuffle(arr) {
 }
 
 /* =========================================================================
-   КАРТОЧКИ ЖК (24 комплекса)
+   КАРТОЧКИ ЖК
    ========================================================================= */
 const COMPLEXES = {
+  // --- СТАРЫЕ ЖК (с ценами, рассрочкой и т.д.) ---
   gyurjyan: {
     name: "Gyurjyan Cascade",
     image: "assets/images/gyurjyan.png",
@@ -25,7 +26,6 @@ const COMPLEXES = {
     installment: "25,26,27: ПВ от 10%, 80% / 10%, срок до 60 мес. 28,30: 10% / 80% / 10%, 50 мес.",
     floors: "9–16 этажей",
     developer: "ART COMPANY",
-    description: "ЖК в Нор-Норке с рассрочкой до 60 месяцев и квартирами 38,7–64,7 м².",
     deadline: "2028–2030 (ориентир)"
   },
   firdus: {
@@ -37,7 +37,6 @@ const COMPLEXES = {
     installment: "ПВ от 10%, рассрочка до 42 месяцев",
     floors: "12–17 этажей",
     developer: "ART COMPANY",
-    description: "Премиальный ЖК в центре Еревана с площадями квартир 49–322 м².",
     deadline: "12/2029 (корп. 12), 14а — 10/2027, 14б — 12/2028, 10–11 — 04/2028"
   },
   neo: {
@@ -49,7 +48,6 @@ const COMPLEXES = {
     installment: "36 мес — без процентов; 48 мес — 10%; 60 мес — 15%",
     floors: "18 этажей",
     developer: "ARCADA",
-    description: "2 корпуса, первые три этажа — бизнес-центры, площади от 45 м².",
     deadline: "IV квартал 2031 года (ориентир)"
   },
   shunch: {
@@ -61,7 +59,6 @@ const COMPLEXES = {
     installment: "36 мес — без процентов; 48 мес — 10%; 60 мес — 15%",
     floors: "21 этаж",
     developer: "ARCADA",
-    description: "2 корпуса по 21 этажу в Арабкире, площади 60–133 м².",
     deadline: "2031"
   },
   pullman: {
@@ -72,8 +69,7 @@ const COMPLEXES = {
     price: "$4 740 – 5 790 / м²",
     installment: "30% первоначально, погасить за 20 мес",
     floors: "15 надземных + 4 подземных",
-    developer: "Pullman",
-    description: "Премиальный ЖК с бассейнами, SPA и фитнес-центром в Норк-Мараше.",
+    developer: "PULLMAN",
     deadline: "2027 год"
   },
   amanoo: {
@@ -85,7 +81,6 @@ const COMPLEXES = {
     installment: "ПВ 30%, 12 мес; сданный — без рассрочки",
     floors: "SARIN: 4–7; IVY: 4–6",
     developer: "AMANOO",
-    description: "Два проекта: SARIN и IVY (площади 92–410 м²) в Норк-Мараше.",
     deadline: "SARIN: конец 2028 года"
   },
   skyline: {
@@ -97,7 +92,6 @@ const COMPLEXES = {
     installment: "ПВ 20%, 80% до конца сдачи, 24 мес",
     floors: "5 корпусов; до 35 этажей",
     developer: "RENSHIN",
-    description: "Крупный ЖК: открытый и закрытый бассейны, фитнес-центр, ~1500 квартир.",
     deadline: "2028 год"
   },
   artlife: {
@@ -109,7 +103,6 @@ const COMPLEXES = {
     installment: "без рассрочки",
     floors: "4 корпуса; 18 этажей",
     developer: "RENSHIN",
-    description: "Брендовые резиденции Kempinski: ~300 резиденций и 50 апартаментов extended stay.",
     deadline: "2026–2027"
   },
   opus: {
@@ -121,19 +114,17 @@ const COMPLEXES = {
     installment: "36 мес — без процентов; 48 мес — 10%; 60 мес — 15%",
     floors: "3 корпуса; 16 этажей",
     developer: "ARM CONSTRUCT",
-    description: "458 квартир площадью 52,53–142,34 м².",
     deadline: "2031 (ориентир)"
   },
   address: {
     name: "THE ADDRESS YEREVAN",
     image: "assets/images/address.png",
-    district: "Цицернакаберд",
+    district: "Кентрон",
     address: "Цицернакабердское шоссе, 33/3",
     price: "от 980 000 – 1 400 000 ₽/м²",
     installment: "36 мес — без процентов; 48 мес — 10%; 60 мес — 15%; бронь 1 000 000",
     floors: "3 корпуса; 21 этаж",
     developer: "ARM CONSTRUCT",
-    description: "Фитнес-центр, Sky Bar, теннисный корт на крыше, кафе и детский сад.",
     deadline: "2032 год"
   },
   bedeck_davtashen: {
@@ -144,8 +135,7 @@ const COMPLEXES = {
     price: "от 650 000 ₽/м²",
     installment: "ПВ 25%, каждые 6 мес по 25%",
     floors: "5 корпусов; 18 этажей",
-    developer: "Bedeck",
-    description: "Площади квартир 59–260 м², 843 парковочных места.",
+    developer: "BEDECK",
     deadline: "2027–2028 (ориентир)"
   },
   bedeck_davidbek: {
@@ -156,8 +146,7 @@ const COMPLEXES = {
     price: "от 410 000 – 510 000 / м²",
     installment: "25% и каждые 6 мес по 25%",
     floors: "10 корпусов; 14–15 этажей",
-    developer: "Bedeck",
-    description: "Площади квартир 47–140 м², остались квартиры 70–140 м².",
+    developer: "BEDECK",
     deadline: "начало 2028"
   },
   parkline: {
@@ -168,8 +157,7 @@ const COMPLEXES = {
     price: "от 410 000 ₽/м²",
     installment: "30% / 40% / 30% — через 6 мес",
     floors: "1 корпус; 16 этажей",
-    developer: "Bedeck",
-    description: "Осталась одна квартира 96 м²; площади 54–131 м².",
+    developer: "BEDECK",
     deadline: "2027–2028 (ориентир)"
   },
   bedeck_abovyan: {
@@ -180,8 +168,7 @@ const COMPLEXES = {
     price: "500 000 / м²",
     installment: "2 года: ПВ 20%, 20% каждые 6 мес (4 раза)",
     floors: "16 этажей",
-    developer: "Bedeck",
-    description: "Осталось 2 квартиры 78 и 82 м² на 16 этаже.",
+    developer: "BEDECK",
     deadline: "2028 год"
   },
   garun: {
@@ -193,7 +180,6 @@ const COMPLEXES = {
     installment: "30% погасить до марта 2027",
     floors: "около 12 этажей",
     developer: "ART RESIDENCE",
-    description: "Площади квартир 60–180 м².",
     deadline: "2027 (ориентир)"
   },
   clubhouse: {
@@ -205,7 +191,6 @@ const COMPLEXES = {
     installment: "ПВ 10%, погасить за 2 года",
     floors: "уточнить",
     developer: "ART RESIDENCE",
-    description: "Сданный ЖК в Норк-Мараше.",
     deadline: "уже сдано"
   },
   komitas_park: {
@@ -217,7 +202,6 @@ const COMPLEXES = {
     installment: "30% первоначалка",
     floors: "уточнить",
     developer: "ORD DEVELOPMENT",
-    description: "ЖК в районе улиц Грибоедова, Мамиконянца и Тиграняна.",
     deadline: "уточнить"
   },
   hayview: {
@@ -228,8 +212,7 @@ const COMPLEXES = {
     price: "от 680 000 – 960 000 ₽/м²",
     installment: "ПВ от 30%",
     floors: "уточнить",
-    developer: "Hay DEVELOP",
-    description: "314 квартир площадью 55,9–98,7 м².",
+    developer: "HAY DEVELOP",
     deadline: "I квартал 2028 года (ориентир)"
   },
   new_komitas: {
@@ -241,7 +224,6 @@ const COMPLEXES = {
     installment: "ПВ 20–30%, рассрочка 20–40 мес (по корпусу); A4 — 40 мес/20%, A3,A5 — 36 мес/20%, A2,A6,A7 — 28 мес/30%, A1,A8,A9,A10 — 20 мес/30%",
     floors: "17 этажей; 10 корпусов в комплексе А",
     developer: "METTA GROUP",
-    description: "Около 5 га; школа, детский сад, магазины, озеленённая территория и зоны отдыха.",
     deadline: "июнь 2027 — март 2028 (по корпусу)"
   },
   nairian_amrots: {
@@ -253,7 +235,6 @@ const COMPLEXES = {
     installment: "если рассрочка на 60 мес - 20 процентов, но кв м меньше 80; 36 - 48 мес без процентов",
     floors: "13 этажей, 1 - коммерческий",
     developer: "CityNest",
-    description: "Квартиры от 43 - 217 кв м.",
     deadline: "декабрь 2029"
   },
   arcada_ardi: {
@@ -265,7 +246,6 @@ const COMPLEXES = {
     installment: "36 мес - без процентов; 48 мес - 10 процентов; 60 мес - 15 процентов",
     floors: "4 корпуса; 1 и 4 корпус - 15, 2 и 3 - 17 этажей",
     developer: "Arcada",
-    description: "квартиры от 35 - 205 кв м, рядом с европниверситетом",
     deadline: "2030 год"
   },
   arare_abovyan: {
@@ -277,7 +257,6 @@ const COMPLEXES = {
     installment: "30% 70 % погасить до 12/2028",
     floors: "4 корпуса; 16 этажей",
     developer: "Arare LLC",
-    description: "Площади квартир 50,9–80,8 м²",
     deadline: "2028 год"
   },
   cascade_view: {
@@ -289,11 +268,46 @@ const COMPLEXES = {
     installment: "первоначальный взнос 20 %, рассрочка до октября 2027 года",
     floors: "два здания по 6 этажей",
     developer: "WE Construction",
-    description: "квартиры от 60,3 до 232 м²",
     deadline: "ноябрь 2027"
-  }
-};
+  },
 
+  // --- НОВЫЕ ЖК ИЗ ТАБЛИЦ (только квартал и застройщик) ---
+  heaven: { name: "Heaven", district: "Кентрон", developer: "HEVN" },
+  parajanov_club_house: { name: "Parajanov club house", district: "Кентрон", developer: "RUTSOG INVEST" },
+  sunday_towers: { name: "Sunday Towers", district: "Арабкир", developer: "SUNDAY TOWERS" },
+  antar: { name: "Antar", district: "Арабкир", developer: "ART COMPANY" },
+  liberty_1: { name: "Liberty 1", district: "Арабкир", developer: "LIBERTY" },
+  tichina_five: { name: "Tichina Five Residence", district: "Малатия-Себастия", developer: "FOUNDER" },
+  fuchik: { name: "Fuchik", district: "Ачапняк", developer: "FOUNDER" },
+  millennium_park: { name: "Millennium Park", district: "Малатия-Себастия", developer: "FOUNDER" },
+  komitas_60: { name: "Komitas 60", district: "Арабкир", developer: "ARM CONSTRUCT" },
+  atlantis_prime: { name: "Atlantis Prime", district: "Арабкир", developer: "ARM CONSTRUCT" },
+  ani_premium: { name: "Ani Premium", district: "Арабкир", developer: "ART COMPANY" },
+  nova: { name: "Nova", district: "Канакер-Зейтун", developer: "NOVA BUILDING" },
+  azatutyun: { name: "Azatutyun", district: "Канакер-Зейтун", developer: "GREEN PROPERTY" },
+  park_building: { name: "Park Building", district: "Давташен", developer: "ART RESIDENCE" },
+  green_hills: { name: "Green Hills", district: "Нор Норк", developer: "GREEN HILLS" },
+  novem_residence: { name: "Novem Residence", district: "Аван", developer: "NEW CITY" },
+  avan_duryan: { name: "Avan Duryan", district: "Аван", developer: "DURYAN 2 U SHIN STROY" },
+  acharyan: { name: "Acharyan", district: "Аван", developer: "NEW CITY" },
+  acharyan_residence: { name: "Acharyan Residence", district: "Аван", developer: "NEW CITY" },
+  ivy: { name: "Ivy", district: "Норк Мараш", developer: "AMANOO" },
+  sarin: { name: "Sarin", district: "Норк Мараш", developer: "AMANOO" },
+  monterosso: { name: "Monterosso", district: "Норк Мараш", developer: "AZBUKA DEVELOPMENT" },
+  lotus: { name: "LOTUS", district: "Норк Мараш", developer: "NEW CITY" },
+  zepyur: { name: "Zepyur", district: "Нор Гех", developer: "ARCADA" },
+  zaart: { name: "Zaart", district: "Кентрон", developer: "ORD DEVELOPMENT" },
+  arare_davtashen: { name: "Arare Davtashen", district: "Давташен", developer: "ARARE" },
+  bedeck_masis: { name: "Bedeck Masis", district: "Масис", developer: "BEDECK" },
+  monte_residence: { name: "Monte Residence", district: "Лениградян", developer: "MONTE" },
+  nest_residence: { name: "Nest Residence", district: "Давташен", developer: "CITYNEST" },
+  ivy_garden: { name: "Ivy Garden", district: "Норк Мараш", developer: "IVY GARDEN" },
+  femida: { name: "Femida", district: "Давташен", developer: "IVY GARDEN" },
+  harmony_residence: { name: "Harmony Residence", district: "Аван", developer: "IVY GARDEN" },
+  yerevan_gate: { name: "Yerevan Gate", district: "Кентрон", developer: "HOLM" },
+  teryan_residence: { name: "Teryan Residence", district: "Касах", developer: "HOLM" },
+  luyser: { name: "Luyser", district: "Аштарак", developer: "LUYSER" }
+};
 
 /* =========================================================================
    ГЕНЕРАТОР ВОПРОСОВ
@@ -316,7 +330,7 @@ function makeAnswers(correctText, wrongOptions) {
   return shuffle(answers);
 }
 
-/* ---------- Угадай ЖК по фотографии (ЕДИНСТВЕННЫЙ РЕЖИМ С КАРТИНКОЙ) ---------- */
+/* ---------- Угадай ЖК по фотографии ---------- */
 function buildPhotoQuestions() {
   const questions = [];
   Object.values(COMPLEXES).forEach((c) => {
@@ -325,7 +339,7 @@ function buildPhotoQuestions() {
       text: "Что это за новостройка?",
       category: "Угадай по фото",
       mode: "photo",
-      image: c.image, // Картинка есть только здесь
+      image: c.image,
       imageAlt: c.name,
       answers: makeAnswers(c.name, wrongNames(c.name))
     });
@@ -333,9 +347,10 @@ function buildPhotoQuestions() {
   return questions;
 }
 
-/* ---------- Определи застройщика ---------- */
+/* ---------- Определи застройщика (для ВСЕХ ЖК) ---------- */
 function buildDeveloperQuestions() {
   const questions = [];
+  // Берем только уникальных застройщиков из базы
   const devs = [...new Set(Object.values(COMPLEXES).map((c) => c.developer))]
     .filter((d) => d && d !== "уточнить");
 
@@ -348,20 +363,39 @@ function buildDeveloperQuestions() {
       text: `Кто является застройщиком ЖК «${c.name}»?`,
       category: "Застройщик",
       mode: "developer",
-      answers: makeAnswers(c.developer, wrongs) // Картинки нет
+      answers: makeAnswers(c.developer, wrongs)
     });
   });
   return questions;
 }
 
-/* ---------- Район и адрес ---------- */
+/* ---------- В каком квартале находится (для ВСЕХ ЖК) ---------- */
+function buildDistrictOnlyQuestions() {
+  const questions = [];
+  const districts = [...new Set(Object.values(COMPLEXES).map((c) => c.district))]
+    .filter((d) => d && d !== "уточнить");
+
+  Object.values(COMPLEXES).forEach((c) => {
+    if (!c.district || c.district === "уточнить") return;
+    const wrongs = shuffle(districts.filter((d) => d !== c.district)).slice(0, 3);
+    if (wrongs.length < 3) return;
+    questions.push({
+      text: `В каком квартале находится ЖК «${c.name}»?`,
+      category: "Квартал",
+      mode: "district",
+      answers: makeAnswers(c.district, wrongs)
+    });
+  });
+  return questions;
+}
+
+/* ---------- Район и адрес (только для старых, у кого есть address) ---------- */
 function buildLocationQuestions() {
   const questions = [];
   Object.values(COMPLEXES).forEach((c) => {
     if (!c.district || !c.address || c.district === "уточнить" || c.address === "уточнить") return;
 
     const correctText = `${c.district}, ${c.address}`;
-
     const allLocations = Object.values(COMPLEXES)
       .filter((x) => x.district && x.address && x.name !== c.name && x.address !== "уточнить" && !x.address.startsWith("точный"))
       .map((x) => `${x.district}, ${x.address}`);
@@ -373,14 +407,14 @@ function buildLocationQuestions() {
         text: `Какой район и адрес у ЖК «${c.name}»?`,
         category: "Район и адрес",
         mode: "location",
-        answers: makeAnswers(correctText, wrongs) // Картинки нет
+        answers: makeAnswers(correctText, wrongs)
       });
     }
   });
   return questions;
 }
 
-/* ---------- Стоимость ---------- */
+/* ---------- Стоимость (только для старых) ---------- */
 function buildPriceQuestions() {
   const questions = [];
   const prices = Object.values(COMPLEXES).map((c) => c.price).filter((p) => p && p !== "уточнить");
@@ -392,13 +426,13 @@ function buildPriceQuestions() {
       text: `Какова цена квадратного метра в ЖК «${c.name}»?`,
       category: "Стоимость",
       mode: "price",
-      answers: makeAnswers(c.price, wrongs) // Картинки нет
+      answers: makeAnswers(c.price, wrongs)
     });
   });
   return questions;
 }
 
-/* ---------- Рассрочка ---------- */
+/* ---------- Рассрочка (только для старых) ---------- */
 function buildInstallmentQuestions() {
   const questions = [];
   const installments = Object.values(COMPLEXES).map((c) => c.installment).filter((i) => i && i !== "уточнить");
@@ -410,13 +444,13 @@ function buildInstallmentQuestions() {
       text: `Какие условия рассрочки и первоначального взноса предлагает ЖК «${c.name}»?`,
       category: "Рассрочка",
       mode: "installment",
-      answers: makeAnswers(c.installment, wrongs) // Картинки нет
+      answers: makeAnswers(c.installment, wrongs)
     });
   });
   return questions;
 }
 
-/* ---------- Этажность ---------- */
+/* ---------- Этажность (только для старых) ---------- */
 function buildFloorsQuestions() {
   const questions = [];
   const floors = Object.values(COMPLEXES).map((c) => c.floors).filter((f) => f && f !== "уточнить");
@@ -428,13 +462,13 @@ function buildFloorsQuestions() {
       text: `Какова этажность (и количество корпусов) ЖК «${c.name}»?`,
       category: "Этажность",
       mode: "floors",
-      answers: makeAnswers(c.floors, wrongs) // Картинки нет
+      answers: makeAnswers(c.floors, wrongs)
     });
   });
   return questions;
 }
 
-/* ---------- Сроки сдачи ---------- */
+/* ---------- Сроки сдачи (только для старых) ---------- */
 function buildDeadlineQuestions() {
   const questions = [];
   const deadlines = Object.values(COMPLEXES).map((c) => c.deadline).filter((d) => d && d !== "уточнить");
@@ -446,22 +480,7 @@ function buildDeadlineQuestions() {
       text: `Каков ориентировочный срок сдачи ЖК «${c.name}»?`,
       category: "Сроки сдачи",
       mode: "deadline",
-      answers: makeAnswers(c.deadline, wrongs) // Картинки нет
-    });
-  });
-  return questions;
-}
-
-/* ---------- Угадай по описанию ---------- */
-function buildDescriptionQuestions() {
-  const questions = [];
-  Object.values(COMPLEXES).forEach((c) => {
-    if (!c.description || c.description.length < 15) return;
-    questions.push({
-      text: `О каком жилом комплексе идёт речь?\n\n«${c.description}»`,
-      category: "Угадай по описанию",
-      mode: "description",
-      answers: makeAnswers(c.name, wrongNames(c.name)) // Картинки нет
+      answers: makeAnswers(c.deadline, wrongs)
     });
   });
   return questions;
@@ -474,12 +493,12 @@ function buildQuestionBank() {
   const bank = [
     ...buildPhotoQuestions(),
     ...buildDeveloperQuestions(),
+    ...buildDistrictOnlyQuestions(),
     ...buildLocationQuestions(),
     ...buildPriceQuestions(),
     ...buildInstallmentQuestions(),
     ...buildFloorsQuestions(),
-    ...buildDeadlineQuestions(),
-    ...buildDescriptionQuestions()
+    ...buildDeadlineQuestions()
   ];
   const seen = new Set();
   return bank.filter((q) => {
