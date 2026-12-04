@@ -271,6 +271,19 @@ const COMPLEXES = {
     deadline: "ноябрь 2027"
   },
 
+  // НОВЫЙ ЖК BEDECK МАСИС
+  bedeck_masis_new: {
+    name: "Bedeck Масис",
+    image: "assets/images/masis.png",
+    district: "Масис",
+    address: "г. Масис, ул. Черагцу 28/1",
+    price: "от 380 000 - 440 000 ֏/м²",
+    installment: "20 % перв взнос, за 2 года",
+    floors: "уточнить",
+    developer: "BEDECK",
+    deadline: "Ориентир: 2028 годы"
+  },
+
   // --- НОВЫЕ ЖК ИЗ ТАБЛИЦ (только квартал и застройщик) ---
   heaven: { name: "Heaven", district: "Кентрон", developer: "HEVN" },
   parajanov_club_house: { name: "Parajanov club house", district: "Кентрон", developer: "RUTSOG INVEST" },
@@ -298,7 +311,9 @@ const COMPLEXES = {
   zepyur: { name: "Zepyur", district: "Нор Гех", developer: "ARCADA" },
   zaart: { name: "Zaart", district: "Кентрон", developer: "ORD DEVELOPMENT" },
   arare_davtashen: { name: "Arare Davtashen", district: "Давташен", developer: "ARARE" },
-  bedeck_masis: { name: "Bedeck Masis", district: "Масис", developer: "BEDECK" },
+  // bedeck_masis уже добавлен выше, так как у него есть полные данные.
+  // Но если вы хотите, чтобы он был просто в общем списке:
+  // bedeck_masis: { name: "Bedeck Masis", district: "Масис", developer: "BEDECK" },
   monte_residence: { name: "Monte Residence", district: "Лениградян", developer: "MONTE" },
   nest_residence: { name: "Nest Residence", district: "Давташен", developer: "CITYNEST" },
   ivy_garden: { name: "Ivy Garden", district: "Норк Мараш", developer: "IVY GARDEN" },
@@ -347,10 +362,9 @@ function buildPhotoQuestions() {
   return questions;
 }
 
-/* ---------- Определи застройщика (для ВСЕХ ЖК) ---------- */
+/* ---------- Определи застройщика ---------- */
 function buildDeveloperQuestions() {
   const questions = [];
-  // Берем только уникальных застройщиков из базы
   const devs = [...new Set(Object.values(COMPLEXES).map((c) => c.developer))]
     .filter((d) => d && d !== "уточнить");
 
@@ -369,7 +383,7 @@ function buildDeveloperQuestions() {
   return questions;
 }
 
-/* ---------- В каком квартале находится (для ВСЕХ ЖК) ---------- */
+/* ---------- В каком квартале находится ---------- */
 function buildDistrictOnlyQuestions() {
   const questions = [];
   const districts = [...new Set(Object.values(COMPLEXES).map((c) => c.district))]
@@ -389,7 +403,7 @@ function buildDistrictOnlyQuestions() {
   return questions;
 }
 
-/* ---------- Район и адрес (только для старых, у кого есть address) ---------- */
+/* ---------- Район и адрес (только для тех, у кого есть address) ---------- */
 function buildLocationQuestions() {
   const questions = [];
   Object.values(COMPLEXES).forEach((c) => {
@@ -414,7 +428,7 @@ function buildLocationQuestions() {
   return questions;
 }
 
-/* ---------- Стоимость (только для старых) ---------- */
+/* ---------- Стоимость (только для тех, у кого есть price) ---------- */
 function buildPriceQuestions() {
   const questions = [];
   const prices = Object.values(COMPLEXES).map((c) => c.price).filter((p) => p && p !== "уточнить");
@@ -432,7 +446,7 @@ function buildPriceQuestions() {
   return questions;
 }
 
-/* ---------- Рассрочка (только для старых) ---------- */
+/* ---------- Рассрочка (только для тех, у кого есть installment) ---------- */
 function buildInstallmentQuestions() {
   const questions = [];
   const installments = Object.values(COMPLEXES).map((c) => c.installment).filter((i) => i && i !== "уточнить");
@@ -450,7 +464,7 @@ function buildInstallmentQuestions() {
   return questions;
 }
 
-/* ---------- Этажность (только для старых) ---------- */
+/* ---------- Этажность (только для тех, у кого есть floors) ---------- */
 function buildFloorsQuestions() {
   const questions = [];
   const floors = Object.values(COMPLEXES).map((c) => c.floors).filter((f) => f && f !== "уточнить");
@@ -468,7 +482,7 @@ function buildFloorsQuestions() {
   return questions;
 }
 
-/* ---------- Сроки сдачи (только для старых) ---------- */
+/* ---------- Сроки сдачи (только для тех, у кого есть deadline) ---------- */
 function buildDeadlineQuestions() {
   const questions = [];
   const deadlines = Object.values(COMPLEXES).map((c) => c.deadline).filter((d) => d && d !== "уточнить");
