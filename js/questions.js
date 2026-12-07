@@ -108,7 +108,7 @@ const COMPLEXES = {
   opus: {
     name: "OPUS RESIDENCES",
     image: "assets/images/opus.png",
-    district: "Ереван (ул. Дро)",
+    district: "Канакер Зейтун",
     address: "ул. Дро, 11/2",
     price: "от 740 000 – 895 000 ֏/м²",
     installment: "36 мес — без процентов; 48 мес — 10%; 60 мес — 15%",
@@ -210,7 +210,7 @@ const COMPLEXES = {
     district: "Арабкир",
     address: "ул. Эмина, 23",
     price: "от 680 000 – 960 000 ֏/м²",
-    installment: "ПВ от 30%",
+    installment: "ПВ от 30% , 60 , 10% при сдаче",
     floors: "уточнить",
     developer: "HAY DEVELOP",
     deadline: "I квартал 2028 года "
